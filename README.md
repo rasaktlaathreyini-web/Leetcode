@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0283-move-zeroes) |
 | [0875-koko-eating-bananas](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1470-shuffle-the-array](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/1470-shuffle-the-array) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0009-palindrome-number) |
+| [0268-missing-number](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## String
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0268-missing-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Matrix
 |  |
@@ -58,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0268-missing-number) |
 ## Trie
 |  |
 | ------- |
@@ -76,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0268-missing-number) |
 | [0875-koko-eating-bananas](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0875-koko-eating-bananas) |
 ## Sorting
 |  |
@@ -85,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0268-missing-number) |
 ## Linked List
 |  |
 | ------- |
