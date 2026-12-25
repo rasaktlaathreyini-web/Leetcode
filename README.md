@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0283-move-zeroes) |
+| [0875-koko-eating-bananas](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1470-shuffle-the-array](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/1672-richest-customer-wealth) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0875-koko-eating-bananas](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0875-koko-eating-bananas) |
 ## Sorting
 |  |
 | ------- |
