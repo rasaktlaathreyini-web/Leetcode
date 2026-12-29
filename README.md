@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0338-counting-bits) |
+| [0693-binary-number-with-alternating-bits](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/rasaktlaathreyini-web/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Matrix
 |  |
